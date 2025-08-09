@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>📒 Plan Your Day ✍️</h1>
+    <p class="caption"><b>Write down your goals & make them happen</b></p>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Type your task here...">
+      <button id="addBtn">➕</button>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+  </div>
+
+  <!-- delete confirm -->
+  <div id="confirmModal" class="modal">
+    <div class="modal-content">
+      <p>Are you sure you want to delete this task?</p>
+      <button id="confirmYes" class="yes">Yes</button>
+      <button id="confirmNo" class="no">No</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
